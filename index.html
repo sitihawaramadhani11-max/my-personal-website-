@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Siti Hawa Ramadani">
+    <title>Home | Siti Hawa Ramadani</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="home">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- HEADER: logo, menu, search -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">Hawa &#128150;</a>
+        <nav aria-label="Main menu">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="reflection.html">Reflection</a></li>
+            <li><a href="sitemap.html">Site Map</a></li>
+          </ul>
+        </nav>
+        <div class="tools">
+          <input
+            type="search"
+            id="search"
+            placeholder="Search..."
+            aria-label="Search this website"
+          >
+          <button
+            class="btn light"
+            type="button"
+            id="textBtn"
+            aria-pressed="false"
+          >
+            Text only
+          </button>
+          <ul id="results"></ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="main">
+      <!-- Hero: greeting, name, profile picture -->
+      <section class="hero">
+        <div>
+          <p id="greeting"><b>Hello!</b></p>
+          <h1>I&rsquo;m Siti Hawa Ramadani</h1>
+          <p>
+            Hello!! I&rsquo;m <b>Hawa</b>, a <b id="age">20</b>-year-old
+            Information Science student at UiTM who loves <mark>pink</mark> and
+            <mark>movies</mark>. Welcome to my personal website!
+          </p>
+          <a class="btn" href="biodata.html">About me</a>
+          <a class="btn light" href="#explore">Explore</a>
+        </div>
+        <img
+          class="profile-pic"
+          src="images/profile.jpg"
+          width="900"
+          height="1200"
+          alt="Photo of Siti Hawa Ramadani"
+        >
+      </section>
+
+      <!-- Clock -->
+      <section class="card clock">
+        <h2>Time now</h2>
+        <div id="time">00:00:00</div>
+        <div id="date"></div>
+      </section>
+
+      <blockquote>&ldquo;Be yourself no matter who you are.&rdquo;</blockquote>
+
+      <!-- Links to other pages -->
+      <section id="explore">
+        <h2>Explore my website</h2>
+        <div class="grid grid-3">
+          <a class="card card-link" href="biodata.html"
+            ><h3>&#128100; Biodata</h3>
+            <p>My details, hobbies and skills.</p></a
+          >
+          <a class="card card-link" href="education.html"
+            ><h3>&#127891; Education</h3>
+            <p>My schools and university.</p></a
+          >
+          <a class="card card-link" href="experience.html"
+            ><h3>&#127973; Experience</h3>
+            <p>My internship.</p></a
+          >
+          <a class="card card-link" href="family.html"
+            ><h3>&#128106; Family</h3>
+            <p>Abah, ibu and me.</p></a
+          >
+          <a class="card card-link" href="gallery.html"
+            ><h3>&#128248; Gallery</h3>
+            <p>My favourite photos.</p></a
+          >
+          <a class="card card-link" href="media.html"
+            ><h3>&#127916; Media</h3>
+            <p>Video and music.</p></a
+          >
+        </div>
+      </section>
+
+      <!-- Image map: click a person to go to a page -->
+      <section class="center">
+        <h2>Meet my friends</h2>
+        <p>Click on a person in this photo (image map).</p>
+        <div class="map-box">
+          <img
+            src="images/classmates.jpg"
+            width="640"
+            height="480"
+            usemap="#friends"
+            alt="Group photo of my classmates"
+          >
+        </div>
+        <map name="friends">
+          <area
+            shape="rect"
+            coords="160,135,280,330"
+            href="biodata.html"
+            alt="Biodata"
+            title="Biodata"
+          >
+          <area
+            shape="rect"
+            coords="280,170,360,350"
+            href="education.html"
+            alt="Education"
+            title="Education"
+          >
+          <area
+            shape="rect"
+            coords="360,150,465,360"
+            href="experience.html"
+            alt="Experience"
+            title="Experience"
+          >
+          <area
+            shape="rect"
+            coords="115,295,225,480"
+            href="family.html"
+            alt="Family"
+            title="Family"
+          >
+          <area
+            shape="rect"
+            coords="230,300,330,480"
+            href="gallery.html"
+            alt="Gallery"
+            title="Gallery"
+          >
+          <area
+            shape="poly"
+            coords="330,350,370,320,450,320,450,480,330,480"
+            href="contact.html"
+            alt="Contact"
+            title="Contact"
+          >
+        </map>
+      </section>
+    </main>
+
+    <div id="toast" role="status"></div>
+
+    <!-- FOOTER: statement of ownership -->
+    <footer>
+      <p>
+        This website is created and owned by
+        <strong>Siti Hawa Ramadani</strong> (2024276682), Diploma in Information
+        Science, <abbr title="Universiti Teknologi MARA">UiTM</abbr>, for
+        <abbr title="Introduction to Web Content Management and Design"
+          >IMD318</abbr
+        >
+        Individual Project.
+      </p>
+      <address>
+        <a href="mailto:Sitihawaramadani11@gmail.com"
+          >Sitihawaramadani11@gmail.com</a
+        >
+        |
+        <a
+          href="https://www.instagram.com/wascalledeve"
+          target="_blank"
+          rel="noopener"
+          >@wascalledeve</a
+        >
+      </address>
+      <p>
+        <small
+          >Created: 12 November 2026 | Last updated: 12 November 2026 |
+          Information correct as of: November 2026</small
+        >
+      </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

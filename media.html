@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Siti Hawa Ramadani">
+    <title>Media | Siti Hawa Ramadani</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="media">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- HEADER: logo, menu, search -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">Hawa &#128150;</a>
+        <nav aria-label="Main menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="media.html" class="active">Media</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="reflection.html">Reflection</a></li>
+            <li><a href="sitemap.html">Site Map</a></li>
+          </ul>
+        </nav>
+        <div class="tools">
+          <input
+            type="search"
+            id="search"
+            placeholder="Search..."
+            aria-label="Search this website"
+          >
+          <button
+            class="btn light"
+            type="button"
+            id="textBtn"
+            aria-pressed="false"
+          >
+            Text only
+          </button>
+          <ul id="results"></ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="main">
+      <section class="center">
+        <h1>Media</h1>
+        <p>Video, music and animation.</p>
+      </section>
+      <section class="center">
+        <h2>&#127916; My story (video)</h2>
+        <video controls width="720" poster="images/video-poster.jpg">
+          <source src="media/my-story.mp4" type="video/mp4">
+          Your browser does not support video.
+        </video>
+      </section>
+
+      <section class="center">
+        <h2>&#127925; My favourite song</h2>
+        <p>&ldquo;Take Me As I Am&rdquo; by Mary J. Blige</p>
+        <iframe
+          title="Spotify player"
+          src="https://open.spotify.com/embed/track/4gGYiGsxhPYpsGIttWLwlT"
+          width="100%"
+          height="152"
+          style="max-width: 600px; border: 0"
+          allow="encrypted-media"
+        ></iframe>
+      </section>
+
+      <section class="center">
+        <h2>&#10024; Animation</h2>
+        <div class="anim">
+          <span>&#128150;</span><span>&#127800;</span><span>&#127872;</span
+          ><span>&#127775;</span>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" role="status"></div>
+
+    <!-- FOOTER: statement of ownership -->
+    <footer>
+      <p>
+        This website is created and owned by
+        <strong>Siti Hawa Ramadani</strong> (2024276682), Diploma in Information
+        Science, <abbr title="Universiti Teknologi MARA">UiTM</abbr>, for
+        <abbr title="Introduction to Web Content Management and Design"
+          >IMD318</abbr
+        >
+        Individual Project.
+      </p>
+      <address>
+        <a href="mailto:Sitihawaramadani11@gmail.com"
+          >Sitihawaramadani11@gmail.com</a
+        >
+        |
+        <a
+          href="https://www.instagram.com/wascalledeve"
+          target="_blank"
+          rel="noopener"
+          >@wascalledeve</a
+        >
+      </address>
+      <p>
+        <small
+          >Created: 12 November 2026 | Last updated: 12 November 2026 |
+          Information correct as of: November 2026</small
+        >
+      </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
